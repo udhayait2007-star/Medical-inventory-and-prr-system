@@ -1,0 +1,21 @@
+{
+  "name": "prr-medical-inventory-system",
+  "version": "1.0.0",
+  "description": "Medical Inventory Management and Patient Refill Reminder (PRR) System Using Data Mining Techniques (DMT)",
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend\""
+  },
+  "keywords": [
+    "medical-inventory",
+    "patient-refill-reminder",
+    "data-mining",
+    "decision-tree",
+    "healthcare",
+    "pharmacy-management"
+  ],
+  "author": "PRR Medical System Team"
+}
